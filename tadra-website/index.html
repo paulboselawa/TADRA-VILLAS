@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <title>Home</title>
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.datatables.net/1.10.16/css/jquery.dataTables.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="main.css">
+  
+  <style>
+    /* Featured-thumb layout: ensure all 4 images fit in one row on wide screens,
+       scale down progressively and allow horizontal scroll on small screens */
+    .featured-row { display:flex; gap:16px; align-items:center; justify-content:center; }
+    /* enforce same visual size for all featured images */
+    .featured-thumb {
+      flex: 0 0 calc((100% - 48px) / 4);
+      max-width: calc((100% - 48px) / 4);
+      width: calc((100% - 48px) / 4);
+      height: 180px;                 /* fixed visual height */
+      object-fit: cover;             /* crop to fill while keeping aspect */
+      border-radius:12px;
+      box-shadow:0 12px 30px rgba(16,12,35,0.12);
+      background:#fff;
+      padding:0;                     /* remove inner padding to keep uniform size */
+      display:block;
+    }
+
+    /* 3-up on medium screens */
+    @media (max-width: 992px) {
+      .featured-thumb {
+        flex: 0 0 calc((100% - 32px) / 3);
+        max-width: calc((100% - 32px) / 3);
+        width: calc((100% - 32px) / 3);
+        height: 160px;
+      }
+    }
+
+    /* 2-up on small screens, allow horizontal scroll */
+    @media (max-width: 768px) {
+      .featured-row { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+      .featured-thumb {
+        flex: 0 0 calc((100% - 16px) / 2);
+        max-width: calc((100% - 16px) / 2);
+        width: calc((100% - 16px) / 2);
+        height: 140px;
+      }
+    }
+
+    /* stacked on very small screens */
+    @media (max-width: 480px) {
+      .featured-thumb {
+        flex: 0 0 100%;
+        max-width: 100%;
+        width: 100%;
+        height: 120px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+
+<header style="box-shadow: 0 2px 4px rgba(235,156,156,0.23); padding: 10px 0; background: transparent;">
+  <div class="container py-2">
+    <div class="row align-items-center">
+      <div class="col-md-3">
+        <a href="#" class="d-flex align-items-center text-decoration-none">
+          <img src="logo2.png" alt="Tadra Villas" style="height:60px; width:auto; object-fit:contain;">
+          <span style="font-size:1.2rem; font-weight:600; color:white; margin-left:15px; line-height:1.2;">Tadra Holiday Villas</span>
+        </a>
+      </div>
+      <div class="col-md-8">
+        <nav class="d-flex justify-content-end" style="gap:20px;">
+          <a href="index.html" style="color: white; text-decoration: none; transition: color 0.3s; font-weight: 500;">BULA</a>
+                    <a href="things-to-do.php" style="color: white; text-decoration: none; transition: color 0.3s; font-weight: 500;">ACCOMODATION</a>
+                    <a href="about-us.php" style="color: white; text-decoration: none; transition: color 0.3s; font-weight: 500;">ACTIVITIES</a>
+                    <a href="contact-us.php" style="color: white; text-decoration: none; transition: color 0.3s; font-weight: 500;">CONTACT US</a>
+        </nav>
+      </div>
+      <div class="col-md-1">
+        <div class="dropdown">
+          <button class="btn dropdown-toggle" type="button" id="dropdownMenuButton" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" style="padding:0.5rem;">
+            <span class="hamburger" aria-hidden="true">
+              <span class="hm-line"></span>
+              <span class="hm-line"></span>
+              <span class="hm-line"></span>
+            </span>
+            <span class="sr-only">Account menu</span>
+          </button>
+          <div class="dropdown-menu dropdown-menu-right" aria-labelledby="dropdownMenuButton">
+            <a class="dropdown-item" href="login.html">Admin </a>
+            <div class="dropdown-divider"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header
+
+<main role="main">
+    <section class="jumbotron text-center" style="
+        background: url('bg3.jpg') no-repeat center center;
+        background-size: cover;
+        min-height: 600px;
+        position: relative;
+        margin-bottom: 0;
+        padding: 8rem 2rem;
+        border-radius: 0;
+    ">
+        <!-- Dark overlay -->
+        <div style="
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.4);
+            z-index: 1;
+        "></div>
+        
+        <div class="container pt-lg-5 pl-5 px-5" style="position: relative; z-index: 2;">
+            <h1 class="display-3" style="color: white; text-shadow: 2px 2px 4px rgba(0,0,0,0.5); font-family: 'Bebas Neue', cursive; letter-spacing: 2px;">Tadra Holiday Villas</h1>
+            <p class="lead" style="color: white; text-shadow: 1px 1px 2px rgba(0,0,0,0.5);">Comfortable, Reasonable & Convenient.</p>
+            <p>
+                <a href="book_now.html" class="btn btn-success btn-lg my-2" style="padding: 0.75rem 2rem;">
+                Book now <i class="fas fa-angle-double-right ml-1"></i>
+                 </a>
+            </p>
+            
+        </div>
+    </section>
+
+    <!-- Intro section on white background (spread-out, not a card) -->
+    <section class="intro-spread py-5" style="background-color:#d5f7d3;">
+      <div class="container text-center">
+    <!-- Intro section on white background (spread-out, not a card) -->
+    <section class="intro-spread py-5" style="background-color:#d5f7d3;">
+      <div class="container text-center">
+        <div class="row justify-content-center">
+          <div class="col-lg-8 col-md-10 mb-4">
+            <h3 class="mb-3" style="font-family: 'Bebas Neue', cursive; font-size:2.6rem; color:#1b2330; line-height:1.05;">🌿 Welcome to Tadra Villa</h3>
+            <p class="lead text-muted" style="font-family:'Great Vibes', cursive; color:#1b2330; font-size:2.1rem; line-height:1.05; display:block; font-weight:600;">Your dream escape awaits.</p>
+
+            <p style="color:#4b5963; line-height:1.7; margin-bottom:1rem; max-width:780px; margin-left:auto; margin-right:auto;">
+              Nestled in a serene setting where comfort meets elegance, Tadra Villa offers a perfect retreat for travelers seeking tranquility, style, and personalized hospitality. Whether you’re here for a romantic getaway, a family holiday, or a relaxing business stay, our villa provides the ideal blend of modern amenities and natural beauty.
+            </p>
+            <!-- Decorative image for the Featured Rooms section -->
+                <!-- featured images in a single responsive row (will fit 4 across on wide screens) -->
+                <div class="my-4 featured-row">
+                    <img src="THV2/home/home1.jpg" alt="Featured 1" class="featured-thumb" loading="lazy" onerror="this.onerror=null;this.src='assets/images/placeholder.jpg';">
+                    <img src="THV2/home/home2.jpg" alt="Featured 2" class="featured-thumb" loading="lazy" onerror="this.onerror=null;this.src='assets/images/placeholder.jpg';">
+                    <img src="THV2/home/home3.jpg" alt="Featured 3" class="featured-thumb" loading="lazy" onerror="this.onerror=null;this.src='assets/images/placeholder.jpg';">
+                    <img src="THV2/home/home4.jpg" alt="Featured 4" class="featured-thumb" loading="lazy" onerror="this.onerror=null;this.src='assets/images/placeholder.jpg';">
+                </div>
+            <h5 style="font-family:'Great Vibes', cursive; color:#1b2330; font-size:2.1rem; line-height:1.05; display:block; font-weight:600;">✨ Why Choose Tadra Villa?</h5>
+            <ul class="mx-auto text-left" style="color:#4b5963; line-height:1.7; margin-bottom:1rem; max-width:640px;">
+              <li>Luxurious, spacious rooms with breathtaking views</li>
+              <li>Private pool and lush garden surroundings</li>
+              <li>Gourmet dining with locally inspired flavors</li>
+              <li>Exceptional service designed around your comfort</li>
+              <li>Convenient location near popular attractions</li>
+            </ul>
+
+            <p style="margin-top:1.25rem; text-align:center;">
+              <span style="font-family:'Great Vibes', cursive; color:#1b2330; font-size:2.1rem; line-height:1.05; display:block; font-weight:600;">
+                🌺 Experience the art of relaxation.
+              </span>
+              <span style="font-family:Inter, system-ui, Arial, sans-serif; color:#4b5963; font-size:1rem; line-height:1.6; display:block; margin-top:6px;">
+                At Tadra Villa, every stay is more than a visit — it’s a memory in the making.
+              </span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Rooms Section -->
+    <section class="rooms-section py-5" style="background-color: #c4edbc;">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-4" style="color: #281651;">OUR FEATURED ROOMS</h2>
+                <p class="lead text-muted" style="font-family: 'Great Vibes', cursive; font-size:1.8rem; margin-top:.25rem;">
+                  Experience comfort and luxury in our carefully designed accommodations
+                </p>
+            </div>
+
+            <div class="row">
+                <!-- Room 1 -->
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow hover-effect" style="border: none; transition: all 0.3s ease; border-radius: 12px; overflow: hidden;">
+                        <div style="position: relative; overflow: hidden;">
+                            <img src="THV2/deluxe.jpg" class="card-img-top" alt="Deluxe Room" style="height: 280px; object-fit: cover; transform: scale(1); transition: transform 0.5s ease;">
+                            <div style="position: absolute; top: 20px; right: 20px; background: rgba(255, 255, 255, 0.95); padding: 8px 16px; border-radius: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.1);">
+                                <span style="font-weight: 600; color: #281651;">From $150/night</span>
+                            </div>
+                        </div>
+                        <div class="card-body" style="padding: 1.5rem;">
+                            <h5 class="card-title mb-3" style="color: #281651; font-size: 1.4rem; font-weight: 600;">Deluxe Room</h5>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <a href="accomodation_deluxe.php" class="btn btn-primary" style="padding: 0.6rem 1.5rem; font-weight: 500; text-transform: uppercase; letter-spacing: 0.5px; border-radius: 6px; background: #281651; border: none; color: white;">View Details</a>
+                                <div class="d-flex align-items-center">
+                                    <i class="fas fa-bed mr-2" style="color: #666;"></i>
+                                    <span style="color: #666; font-size: 0.9rem;">2 Guests</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Room 2 -->
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow hover-effect" style="border: none; transition: all 0.3s ease; border-radius: 12px; overflow: hidden;">
+                        <div style="position: relative; overflow: hidden;">
+                            <img src="THV2/super.jpg" class="card-img-top" alt="Superior Suite" style="height: 280px; object-fit: cover; transform: scale(1); transition: transform 0.5s ease;">
+                            <div style="position: absolute; top: 20px; right: 20px; background: rgba(255, 255, 255, 0.95); padding: 8px 16px; border-radius: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.1);">
+                                <span style="font-weight: 600; color: #281651;">From $250/night</span>
+                            </div>
+                        </div>
+                        <div class="card-body" style="padding: 1.5rem;">
+                            <h5 class="card-title mb-3" style="color: #281651; font-size: 1.4rem; font-weight: 600;">Superior Suite</h5>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <a href="accomodation_super.php" class="btn btn-primary" style="padding: 0.6rem 1.5rem; font-weight: 500; text-transform: uppercase; letter-spacing: 0.5px; border-radius: 6px; background: #281651; border: none; color: white;">View Details</a>
+                                <div class="d-flex align-items-center">
+                                    <i class="fas fa-bed mr-2" style="color: #666;"></i>
+                                    <span style="color: #666; font-size: 0.9rem;">2 Guests</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Room 3 -->
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow hover-effect" style="border: none; transition: all 0.3s ease; border-radius: 12px; overflow: hidden;">
+                        <div style="position: relative; overflow: hidden;">
+                            <img src="THV2/family.jpg" class="card-img-top" alt="Family Villa" style="height: 280px; object-fit: cover; transform: scale(1); transition: transform 0.5s ease;">
+                            <div style="position: absolute; top: 20px; right: 20px; background: rgba(255, 255, 255, 0.95); padding: 8px 16px; border-radius: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.1);">
+                                <span style="font-weight: 600; color: #281651;">From $350/night</span>
+                            </div>
+                        </div>
+                        <div class="card-body" style="padding: 1.5rem;">
+                            <h5 class="card-title mb-3" style="color: #281651; font-size: 1.4rem; font-weight: 600;">Family Villa</h5>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <a href="accomodation_family.php" class="btn btn-primary" style="padding: 0.6rem 1.5rem; font-weight: 500; text-transform: uppercase; letter-spacing: 0.5px; border-radius: 6px; background: #281651; border: none; color: white;">View Details</a>
+                                <div class="d-flex align-items-center">
+                                    <i class="fas fa-bed mr-2" style="color: #666;"></i>
+                                    <span style="color: #666; font-size: 0.9rem;">4 Guests</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   
+</main>
+
+<footer class="footer-section" style="
+    background: linear-gradient(to right, #14092e, #281651);
+    color: #fff;
+    padding: 60px 0 30px;
+    position: relative;
+    margin-top: 100px;
+">
+    <div class="container">
+        <div class="row">
+            <!-- About Section -->
+            <div class="col-lg-4 mb-5 mb-lg-0">
+                <h5 class="text-uppercase mb-4" style="color: #fff; font-weight: 600;">About Tadra Villas</h5>
+                <p class="mb-4" style="color: rgba(255, 255, 255, 0.7);">Experience luxury and comfort at Tadra Villas. We offer the perfect blend of modern amenities and traditional hospitality.</p>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/profile.php?id=61573903873489&sk=photos" class="me-3" style="color: #fff; font-size: 1.5rem; margin-right: 15px;"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="me-3" style="color: #fff; font-size: 1.5rem; margin-right: 15px;"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="me-3" style="color: #fff; font-size: 1.5rem; margin-right: 15px;"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="col-lg-4 mb-5 mb-lg-0">
+                <h5 class="text-uppercase mb-4" style="color: #fff; font-weight: 600;">Quick Links</h5>
+                <ul class="list-unstyled" style="color: rgba(255, 255, 255, 0.7);">
+                    <li class="mb-3"><a href="accomodation.php" style="color: inherit; text-decoration: none;">Our Rooms</a></li>
+                    <li class="mb-3"><a href="things-to-do.php" style="color: inherit; text-decoration: none;">Facilities</a></li>
+                    <li class="mb-3"><a href="about-us.php" style="color: inherit; text-decoration: none;">About Us</a></li>
+                    <li class="mb-3"><a href="contact-us.php" style="color: inherit; text-decoration: none;">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact Info -->
+            <div class="col-lg-4">
+                <h5 class="text-uppercase mb-4" style="color: #fff; font-weight: 600;">Contact Us</h5>
+                <ul class="list-unstyled" style="color: rgba(255, 255, 255, 0.7);">
+                    <li class="mb-3"><i class="fas fa-map-marker-alt me-2" style="margin-right: 10px;"></i>123 Villa Street, Suva, Fiji</li>
+                    <li class="mb-3"><i class="fas fa-phone me-2" style="margin-right: 10px;"></i>+679 123 4567</li>
+                    <li class="mb-3"><i class="fas fa-envelope me-2" style="margin-right: 10px;"></i>info@tadravillas.com</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Horizontal Line -->
+        <hr style="border-color: rgba(255, 255, 255, 0.1); margin: 40px 0;">
+
+        <!-- Bottom Footer -->
+        <div class="row align-items-center">
+            <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                <p class="mb-0" style="color: rgba(255, 255, 255, 0.7);">&copy; <?= date('Y') ?> Tadra Villas. All rights reserved.</p>
+            </div>
+            <div class="col-md-6 text-center text-md-end">
+                <a href="terms.php" class="me-3" style="color: rgba(255, 255, 255, 0.7); text-decoration: none; margin-right: 15px;">Terms & Conditions</a>
+                <a href="privacy.php" style="color: rgba(255, 255, 255, 0.7); text-decoration: none;">Privacy Policy</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- JS -->
+<script src="https://code.jquery.com/jquery-3.6.3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/reservation.js"></script>ibs/font-awesome/6.4.0/js/all.min.js"></script>
+</body> src="assets/js/reservation.js"></script>
+</html>
+</html>
+
